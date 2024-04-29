@@ -400,5 +400,6 @@ FodyWeavers.xsd
 # Python Environment
 py_env/*
 
+*.html
 phone_props/*
 .vscode/settings.json
