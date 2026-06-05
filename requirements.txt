@@ -1,5 +1,5 @@
 ipykernel == 6.29
 pytz      == 2024.1
 pandas    == 2.2
-pyarrow   == 16
+pyarrow   == 23.0.1
 bigtree   == 0.17
